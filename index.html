@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SSB Bahestur Football Club</title>
+<meta name="description" content="Sekolah sepak bola usia dini: latihan terstruktur, rapor digital, dan kemitraan dengan orang tua.">
+<meta name="theme-color" content="#0A305D">
+<meta property="og:title" content="SSB Bahestur Football Club">
+<meta property="og:description" content="Sekolah sepak bola usia dini: latihan terstruktur, rapor digital, dan kemitraan dengan orang tua.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/ikon-512.png">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="css/gaya.css">
+<link rel="stylesheet" href="css/landing.css">
+</head>
+<body>
+<div id="pita"></div>
+<div class="atas"><div class="wadah" id="atas"></div></div>
+<header class="kepala"><div class="wadah">
+  <a class="merek" href="#beranda"><img data-logo src="img/logo.webp" alt="Logo SSB Bahestur" width="66" height="66"><span><b data-nama>SSB Bahestur</b><small data-tagline>Football Club</small></span></a>
+  <nav class="nav" aria-label="Menu utama"><a href="#beranda" class="aktif">Beranda</a><a href="#tentang">Tentang</a><a href="#program">Program</a><a href="#fasilitas">Fasilitas</a><a href="#pendaftaran">Pendaftaran</a><a href="#galeri">Galeri</a><a href="#cek">Cek Keaslian</a><a href="#kontak">Kontak</a><a href="app.html">Masuk Aplikasi</a></nav>
+  <a class="masuk" href="app.html">Masuk</a>
+  <span id="ajakan"></span>
+  <button type="button" class="btn polos ikon buka-menu" aria-label="Buka menu" aria-expanded="false"></button>
+</div></header>
+<main>
+  <section class="hero" id="beranda"><div class="slaid"><img class="on" src="img/hero.svg" alt=""></div><div class="kendali" role="group" aria-label="Slide gambar" hidden></div><div class="wadah"><div class="sapa">Selamat datang di SSB Bahestur</div><h1>Membentuk Pemain Hebat <em>untuk Masa Depan Gemilang</em></h1><p>Akademi sepak bola usia dini dengan latihan terstruktur sesuai kelompok umur dan perkembangan pemain yang bisa dipantau orang tua lewat aplikasi.</p></div></section>
+  <div id="bagian"></div>
+  <section class="blok es" id="cek"><div class="wadah cek-wadah"><div class="info"><h2>Cek Keaslian</h2><p>Setiap dokumen yang keluar dari sistem kami mempunyai nomor serial. Siapa pun bisa memeriksanya di sini tanpa akun.</p><ul id="cek-info"></ul></div><div class="kartu" id="cek-kotak"></div></div></section>
+</main>
+<footer class="kaki" id="kontak"><div class="wadah">
+  <div><div class="merek"><span class="bulat"><img data-logo src="img/logo.webp" alt="" width="66" height="66"></span><span><b data-nama>SSB Bahestur</b><small data-tagline>Football Club</small></span></div><p id="kaki-merek"></p></div>
+  <div><h3>Tautan Cepat</h3><ul class="dk"><li><a href="#beranda">Beranda</a></li><li><a href="#tentang">Tentang</a></li><li><a href="#program">Kelompok Umur</a></li><li><a href="#galeri">Galeri</a></li><li><a href="#cek">Cek Keaslian</a></li><li><a href="app.html">Masuk Aplikasi</a></li><li><a href="app.html#/masuk?tab=daftar">Pendaftaran</a></li></ul></div>
+  <div><h3>Hubungi Kami</h3><ul id="kaki-kontak"></ul></div>
+  <div><h3>Ikuti Kami</h3><div class="sos" id="kaki-sos"></div></div>
+</div><div class="bw"><div class="wadah" style="display:block" id="kaki-hak"></div></div></footer>
+<script src="js/config.js"></script>
+<script src="js/ikon.js"></script>
+<script src="js/inti.js"></script>
+<script src="js/cs.js"></script>
+<script src="js/cek.js"></script>
+<script src="js/landing.js"></script>
+<script>document.querySelector('.buka-menu').innerHTML = CC.U.ic('menu'); document.getElementById('cek-info').innerHTML = ['Nama atlet dan Kartu ID', 'Rapor perkembangan', 'Kwitansi pembayaran', 'Laporan, album, dan surat resmi'].map(function (x) { return '<li>' + CC.U.ic('check_circle') + x + '</li>'; }).join('');</script>
+</body>
+</html>
